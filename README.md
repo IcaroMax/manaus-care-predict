@@ -44,14 +44,23 @@ O **PrevSUS** foi concebido para transformar dados históricos de atendimento e 
 
 ---
 
-## 🎬 Demonstração e Telas
+## 🎬 Demonstração
+
+### Screenshots da Aplicação
+
+<div align="center">
+  <img src="docs/screenshots/tela-principal.png" alt="Tela Principal - Busca e Apresentação" width="48%">
+  <img src="docs/screenshots/tela-secundaria.png" alt="Catálogo de UBS - Filtros por Zona e Unidades" width="48%">
+</div>
+
+<br>
 
 A interface do PrevSUS foi desenvolvida sob a filosofia *Mobile-First*, atendendo desde smartphones compactos até monitores desktop de alta resolução:
 
 | Rota | Descrição | Destaques de UX / A11y |
 | :--- | :--- | :--- |
-| `/` | **Página Inicial** | Apresentação institucional, indicador do ODS 3, campo de busca com sugestões rápidas e atalho para o catálogo. |
-| `/ubs` | **Catálogo de Unidades** | Busca textual com debounce de 250ms, filtros por Zonas de Manaus (*Norte*, *Sul*, *Leste*, *Oeste*, *Centro-Sul*), ordenação alfabética padrão (A–Z) e ordenação por proximidade geográfica opcional. |
+| `/` | **Página Inicial (Tela Principal)** | Apresentação institucional, indicador do ODS 3, campo de busca com sugestões rápidas, geolocalização no cliente e atalho para o catálogo. |
+| `/ubs` | **Catálogo de Unidades (Tela Secundária)** | Busca textual com debounce de 250ms, filtros por Zonas de Manaus (*Norte*, *Sul*, *Leste*, *Oeste*, *Centro-Sul*), status operacional e ordenação alfabética padrão (A–Z). |
 | `/ubs/$id` | **Painel Preditivo Detalhado** | Dados cadastrais (CNES, endereço, horário), status de funcionamento em tempo real e seletores dinâmicos de dia/faixa horária acoplados ao motor de Machine Learning. |
 
 ---
